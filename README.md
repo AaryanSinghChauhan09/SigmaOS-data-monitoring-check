@@ -1,6 +1,6 @@
 # SigmaOS-data-monitoring-check
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Scaffold stub — consolidated into SigmaOS-data-validation
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~326 non-empty LOC
 - **Tests:** `tests/` present
